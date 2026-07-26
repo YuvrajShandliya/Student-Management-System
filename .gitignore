@@ -1,0 +1,17 @@
+# React dependencies
+frontend/node_modules
+
+# React build files
+frontend/dist
+
+# Spring Boot compiled files
+backend/target
+
+# VS Code settings
+.vscode
+
+# IntelliJ IDEA settings
+.idea
+
+# Mac files
+.DS_Store
